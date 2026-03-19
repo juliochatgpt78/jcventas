@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/PCX/AndroidStudioProjects/jcventas/windows/out/build/x64-Debug/cmake_install.cmake",
+		"C:/Users/PCX/AndroidStudioProjects/jcventas/windows/out/build/x64-Debug/flutter/cmake_install.cmake",
+		"C:/Users/PCX/AndroidStudioProjects/jcventas/windows/out/build/x64-Debug/runner/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

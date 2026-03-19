@@ -1,0 +1,23 @@
+RewriteEngine On
+RewriteBase /jcventas/api/
+
+# Permitir acceso a archivos existentes
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Redirigir todo a index.php para API (opcional para enrutamiento avanzado)
+# RewriteRule ^(.*)$ index.php [QSA,L]
+
+# Proteger archivos sensibles (Sintaxis Apache 2.4)
+<FilesMatch "\.(sql|md|git)$">
+    Require all denied
+</FilesMatch>
+
+# Deshabilitar listado de directorios
+Options -Indexes
+
+# Configurar PHP (opcional)
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+php_value max_execution_time 300
